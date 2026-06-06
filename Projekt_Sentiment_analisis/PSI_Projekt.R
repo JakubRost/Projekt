@@ -1,7 +1,7 @@
 #' ---
-#' title: "Sentiment analysis of Chair Jerome Powell's statements (10.2023 - 04.2026)"
+#' title: "Analiza sentymentu wypowiedzi Jerome'a Powella (10.2023 - 04.2026)"
 #' author: "Author"
-#' date: "date"
+#' date: "06.06.2026"
 #' output:
 #'    html_document:
 #'      df_print: paged
